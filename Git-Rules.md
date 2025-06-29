@@ -2,6 +2,8 @@
 
 To make submitting and merging code easier and more organized, here is a quick guide on how to set up your task with the repo. 
 
+This page is copied over from the [rsx-rover](https://github.com/rsx-utoronto/rsx-rover/wiki/Completing-a-Task) repo (ros1).
+
 ## Step 1: Creating your branch
 
 To get started, go to your local repo on your computer (or docker container) and make sure it is up to date with master
