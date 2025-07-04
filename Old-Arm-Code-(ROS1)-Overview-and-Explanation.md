@@ -12,21 +12,33 @@ Most of the arm code can be found within the following file path: rsx-rover/rove
 ## Standard 6-DoF Nodes
 
 ### Arm_Controller
+File Path: [rover/arm/ros1/Controller/arm_controller.py](https://github.com/rsx-utoronto/rsx-rover/blob/master/rover/arm/ros1/Controller/arm_controller.py)
+
+### arm_keyboard_controller
+File Path: [rover/arm/ros1/Controller/arm_keyboard_controller.py](https://github.com/rsx-utoronto/rsx-rover/blob/master/rover/arm/ros1/Controller/arm_keyboard_controller.py)
 
 ### CAN_recv
+File Path: [rover/arm/ros1/CAN/CAN_recv.py](https://github.com/rsx-utoronto/rsx-rover/blob/master/rover/arm/ros1/CAN/CAN_recv.py)
 
 ### CAN_send
+File Path: [rover/arm/ros1/CAN/CAN_send.py](https://github.com/rsx-utoronto/rsx-rover/blob/master/rover/arm/ros1/CAN/CAN_send.py)
 
-### Safety
+### Arm_Safety
+File Path: [rover/arm/ros1/safety/safety.py](https://github.com/rsx-utoronto/rsx-rover/blob/master/rover/arm/ros1/safety/safety.py)
 
-### manual
+### Arm_Manual
+File Path: [rover/arm/ros1/manual/manual.py](https://github.com/rsx-utoronto/rsx-rover/blob/master/rover/arm/ros1/manual/manual.py)
 
 ### arm_inverse_kinematics
 File Path: [rsx-rover/rover/arm/ros1/IK/arm_inverse_kinematics.py](https://github.com/rsx-utoronto/rsx-rover/blob/master/rover/arm/ros1/IK/arm_inverse_kinematics.py)
+
+### arm_viz
+File Path: [rover/arm/ros1/Visualization/arm_viz.py](https://github.com/rsx-utoronto/rsx-rover/blob/master/rover/arm/ros1/Visualization/arm_viz.py)
 
 ## Arm-Sci Nodes
 ![Current Arm-Sci Ros Node Architecture drawio](https://github.com/user-attachments/assets/fa6a2973-e851-445b-bed9-ce27ed6dd8de)
 
 The only ros node difference between the 6-dof arm and arm-sci arm is that Arm_Sci replaces manual and arm_inverse_kinematics.
 
-### Arm-Sci
+### arm_sci
+File Path: [rover/arm/ros1/IK/arm_sci.py](https://github.com/rsx-utoronto/rsx-rover/blob/master/rover/arm/ros1/IK/arm_sci.py)
