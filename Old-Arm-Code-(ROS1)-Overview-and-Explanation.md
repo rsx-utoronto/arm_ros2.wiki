@@ -9,8 +9,6 @@ Most of the arm code can be found within the following file path: rsx-rover/rove
 ![Current Arm Ros Node Architecture drawio](https://github.com/user-attachments/assets/51fb3b2a-c8ec-4fac-919b-7bc687c0719b)
 
 
-
-
 ## Standard 6-DoF Nodes
 
 ### Arm_Controller
@@ -27,6 +25,7 @@ Most of the arm code can be found within the following file path: rsx-rover/rove
 File Path: [rsx-rover/rover/arm/ros1/IK/arm_inverse_kinematics.py](https://github.com/rsx-utoronto/rsx-rover/blob/master/rover/arm/ros1/IK/arm_inverse_kinematics.py)
 
 ## Arm-Sci Nodes
+![Current Arm-Sci Ros Node Architecture drawio](https://github.com/user-attachments/assets/fa6a2973-e851-445b-bed9-ce27ed6dd8de)
 
 The only ros node difference between the 6-dof arm and arm-sci arm is that Arm_Sci replaces manual and arm_inverse_kinematics.
 
