@@ -3,6 +3,8 @@
 The old arm code can be found in the ros1 [rsx-rover](https://github.com/rsx-utoronto/rsx-rover) mega package.
 
 Most of the arm code can be found within the following file path: rsx-rover/rover/arm/ros1. However, not all folders within it are useful and some crucial arm is shared with software so it can be found in different file paths. The following diagram should illustrate where arm code can be found:
+![Arm Folder Strucutre in rsx-rover drawio](https://github.com/user-attachments/assets/ca19bcc4-afd2-4a60-9f03-723ad1e785c6)
+
 
 # ROS1 Arm Node Architecture
 
