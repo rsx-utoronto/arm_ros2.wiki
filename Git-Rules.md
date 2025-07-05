@@ -86,7 +86,7 @@ Any changes will be added to the PR when you push new changes to your branch, as
 
 # Git Ignore
 
-You do **NOT** need to **PUSH EVERYTHING** in your local instance of the repository. Your development environment will generate files required to build and run your code. For example, python will generate a `__pycache__` folder which does not need to be pushed as python will generate that folder on any computer. Therefore you do not need to push it as it makes the repo more unorganized and takes up unnecessary space. Another example would be the binaries generated after you compile C files — those do not need to be pushed.
+You **DO** **NOT** need to **PUSH EVERYTHING** in your local instance of the repository. Your development environment will generate files required to build and run your code. For example, python will generate a `__pycache__` folder which does not need to be pushed as python will generate that folder on any computer. Therefore you do not need to push it as it makes the repo more unorganized and takes up unnecessary space. Another example would be the binaries generated after you compile C files — those do not need to be pushed.
 
 The take away should be you only push files required to build and run your code. You should NOT push the built files. The `.gitignore` file comes in very handy for this so you don't accidentally push something you don't want too. The `.gitignore` contains files and filepaths that git will not track. The the ROS1 repo, the `.gitignore` file looked like this:
 
