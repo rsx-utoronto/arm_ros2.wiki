@@ -14,8 +14,12 @@ Most of the arm code can be found within the following file path: rsx-rover/rove
 ### Arm_Controller
 File Path: [rover/arm/ros1/Controller/arm_controller.py](https://github.com/rsx-utoronto/rsx-rover/blob/master/rover/arm/ros1/Controller/arm_controller.py)
 
+The `Arm_Controller` node translates inputs from the `/arm/joy` topic to the `/arm_inputs` topic and controls the "state" (think state machine state) the arm is in. `/arm/joy` inputs are only translated if the arm is in the proper state to do so. The data type that `/arm_inputs` is can be found at the following path: [msg/ArmInputs.msg](https://github.com/rsx-utoronto/rsx-rover/blob/master/msg/ArmInputs.msg). The topic translation was a design choice made by me (Parm) to allow for mode code readability — it's easier to figure out what a joy input if the value you're reading reflects the name of the button instead of an arbitrary value in a list. I sort of regret this decision because it adds unnecessary overhead and complexity to the system. I leave it up to future arm software members to decide to keep or remove this design choice in the future.
+
 ### arm_keyboard_controller
 File Path: [rover/arm/ros1/Controller/arm_keyboard_controller.py](https://github.com/rsx-utoronto/rsx-rover/blob/master/rover/arm/ros1/Controller/arm_keyboard_controller.py)
+
+`arm_keyboard_controller` function almost identically to the `Arm_Controller` node. The only difference is that it directly reads keyboard inputs instead of subscribing to the `/arm/joy` topic. For the future, it might be better to make `arm_keyboard_controller` publish to `/arm/joy` so that it replaces the `joy` node instead of both the `joy` and `Arm_Controller` nodes. That would allow for more re-use of existing code. 
 
 ### CAN_recv
 File Path: [rover/arm/ros1/CAN/CAN_recv.py](https://github.com/rsx-utoronto/rsx-rover/blob/master/rover/arm/ros1/CAN/CAN_recv.py)
