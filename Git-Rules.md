@@ -83,3 +83,23 @@ Now you can write a description of the change you made and what they do in your 
 After the PR has been submitted, one of the leads will review your code and make any comments/request any necessary changes. In the future, we will also have a CI/CD pipeline to improve the integration of new code.
 
 Any changes will be added to the PR when you push new changes to your branch, as usual. After the changes have been approved, your branch will be merged into the main repo and your development branch will be deleted.
+
+# Git Ignore
+
+You do **NOT** need to **PUSH EVERYTHING** in your local instance of the repository. Your development environment will generate files required to build and run your code. For example, python will generate a `__pycache__` folder which does not need to be pushed as python will generate that folder on any computer. Therefore you do not need to push it as it makes the repo more unorganized and takes up unnecessary space. Another example would be the binaries generated after you compile C files — those do not need to be pushed.
+
+The take away should be you only push files required to build and run your code. You should NOT push the built files. The `.gitignore` file comes in very handy for this so you don't accidentally push something you don't want too. The `.gitignore` contains files and filepaths that git will not track. The the ROS1 repo, the `.gitignore` file looked like this:
+
+```
+.vscode
+bryan-docker
+rover/autonomy/tests/lidar.bag
+rover/autonomy/tests/icsens-visual-inertial-lidar-dataset-1.bag
+*.pyc
+*.pyo
+__pycache__/
+rover/arm/scripts/__pycache__/
+scripts/GUI/tile_cache/
+genie_pics/
+science_data/
+```
